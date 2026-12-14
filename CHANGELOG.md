@@ -4,6 +4,12 @@ Template releases. `npm run platform -- check` says when a newer one is out;
 `npm run platform -- upgrade` applies it (see `scripts/platform.mjs`).
 Managed by the template: replaced on upgrade.
 
+## 0.7.20
+
+- Optional. The AI no longer hides Buy buttons in test mode: `ready` from the catalogue is the only thing that
+  shows or hides one, and a published site the owner keeps in test mode still sells, with test cards.
+  `docs/agent/payments.md` (step 1, "Sandbox and live", "Never"). No code changes.
+
 ## 0.7.19
 
 - Required. Pages with their own styles no longer show unstyled after a click from another page. The CSS was inlined

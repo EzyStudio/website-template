@@ -21,8 +21,8 @@ import {join} from 'node:path';
 const RULES = {
   "kit": {
     "template": "astro-static",
-    "version": "0.7.19",
-    "madeOn": "2026-11-24"
+    "version": "0.7.20",
+    "madeOn": "2026-12-14"
   },
   "versionsUrl": "https://ezystudio.com/api/public/templates/v1/versions",
   "templateFile": "template.json",
@@ -39,7 +39,7 @@ const RULES = {
     "AGENTS.md": "4f956a8cafb896decf8889982da03210bf573ce9a0b9ccf5455017a86620d2b4",
     "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
     "docs/agent/accessibility.md": "79cfcc536c8a3a1fcde8c304cb1cb69ffa31694ad98f48094108861ebfef8902",
-    "docs/agent/payments.md": "b38d0d5b9a21f93515c2bbe2d0749e185a24b9e573b272b776e56be3efc98287",
+    "docs/agent/payments.md": "ddbb6d8c12dc7a38ff23dd8eca9d5be4318a6582a84fdf8bae16e22608ef027a",
     "docs/agent/performance.md": "d5fa13ffa5a164d6fa5c4518bccdd97039cb9a275f58e2fad4a269ff0716f99e",
     "docs/agent/plans-catalogue.md": "53dd4132fba245011aeed8f7de190bb58146466cddb8016d82395488752cbbad",
     "docs/agent/preview.md": "ff7d763709332e47cfac95d3ce799007fea2830adbc13742b6f7a633ff6ba730",
@@ -50,10 +50,10 @@ const RULES = {
     "GEMINI.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
   },
   "managedFiles": {
-    "CHANGELOG.md": "8bc16194cdd350276da91b4961f6a8c408c349615f5a2d4468c98d40a6841699",
-    "scripts/managed-files.json": "fd5c794345c0c51a7eb1d2db89329b6b1edaf218ce474da3aaf138ec204d07ee",
+    "CHANGELOG.md": "90f1bb7c775907362f2b0544076a601c4f0f072002efb778d0910993a9509f88",
+    "scripts/managed-files.json": "688d064c49a279088cc657a7c34d602de3633e85f1595746b87115aaf426b8f4",
     "scripts/platform.mjs": "b608900fdc324ec2c47ebb5a655cd4e836bc57d53ba159615c6f3b88e7fe62db",
-    "template.json": "fa1f07eef8c27ed3a09a46684795e3666c821769e6b801d2ed0a23699a6c94b7"
+    "template.json": "1d4c3258a6a071b6ecdb8293bfcdc9b3a58ab50e52f45605d20c0810e27303a2"
   },
   "developerFiles": [
     "DEVELOPERS.md",

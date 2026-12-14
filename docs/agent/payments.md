@@ -29,6 +29,8 @@ so ask the owner which currency they sell in before writing prices into the page
    (`GET {{API_PREFIX}}/public/site/v1/payments` → `{mode, ready, prices}`; `ready` false = not
    taking payments yet → "Coming soon", no button) and draws one card per price. Or write your own
    copy and put a `<BuyButton price="<key>">` in it (it turns itself into "Coming soon" too).
+   **`ready` is the ONLY gate**: test mode still sells, with test cards, so never hide, disable or
+   replace a button because `mode` is `test` (the checkout says it's a test by itself).
 2. **Let the visitor choose how to pay** when more than one way takes the price (its currency,
    and its free trial when it has one): the Buy dialog asks "How do you want to pay?" (the ways
    from `GET …/payments/gateways?price=<key>` → `{gateways: [{slug, name}]}`). One way → no
@@ -109,8 +111,9 @@ import Base from '../layouts/Base.astro';
 - The Preview is the dev server: the platform does not answer there, so the button says
   "Payments work on your published site." That is expected.
 - The published site takes TEST payments (sandbox; the checkout says so) until the owner connects
-  a live gateway in the dashboard; then it takes real payments by itself. Nothing in the code
-  changes between the two.
+  a live gateway in the dashboard; then it takes real payments by itself. The owner can also keep
+  it in test mode on purpose, to try a purchase with a test card. Nothing in the code changes
+  between the two, and no button depends on the mode.
 - `404` from the endpoint means payments are not on for this site (or the Preview): the button
   shows the same note. Other errors show their message next to the button.
 
@@ -124,6 +127,7 @@ and subscription in the dashboard.
 
 ## Never
 - An amount, a gateway key or a price id in a request: the price KEY only.
+- A Buy button shown, hidden or swapped for "Coming soon" by `mode` (`mode === 'live'`): `ready` alone decides.
 - A card field, or a checkout or payment script of your own (Stripe.js, PayPal buttons): the Buy
   button's built-in form is the only one.
 - A "members area" faked in the browser after a payment (`localStorage`, a secret URL).
